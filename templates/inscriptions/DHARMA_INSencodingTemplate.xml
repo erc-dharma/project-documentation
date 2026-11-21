@@ -13,7 +13,7 @@
             <!--<title type="alt">Uncomment to add alternative titles</title>-->
             <respStmt>
                <resp key="creator"/>
-               <!-- Insert the ID and name of the creator(s) of the digital edition. If applicable, use only <name> instead of <foreame> and <surname>. Iterate the <persName> element to add more than one creator. -->
+               <!-- Insert the ID and name of the creator(s) of the digital edition. If applicable, use only <name> instead of <forename> and <surname>. Iterate the <persName> element to add more than one creator. -->
                <persName ref="part:jodo">
                   <forename>John</forename>
                   <surname>Doe</surname>
